@@ -116,6 +116,10 @@ for creating Channels for diagnostic servers using the hardware
 * ISO-TP (Software)
 * CAN
 
+### CANsub (CSS Electronics)
+* ISO-TP (Software)
+* CAN
+
 ### D-PDU (ISO 22900-2)
 TBA
 

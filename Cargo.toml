@@ -33,6 +33,7 @@ passthru = [
 ]
 slcan = ["dep:serialport"]
 pcan-usb = ["dep:libloading", "dep:winapi", "dep:enum-repr"]
+cansub = ["dep:rustls", "dep:tungstenite", "dep:serde_json"]
 serde = ["dep:serde", "bitflags/serde", "automotive_diag/serde"]
 
 [dependencies]
@@ -49,6 +50,8 @@ thiserror = "2.0.18"
 serialport = { version = "4.9.0", optional = true }
 bitflags = "2.13.0"
 serde = { version = "1.0.219", features = ["derive"], optional = true }
+rustls = { version = "0.23", default-features = false, features = ["ring", "std", "tls12"], optional = true }
+tungstenite = { version = "0.30", default-features = false, features = ["handshake"], optional = true }
 
 [dev-dependencies]
 env_logger = "0.11.10"

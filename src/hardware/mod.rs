@@ -22,6 +22,9 @@ pub mod slcan;
 #[cfg(feature = "pcan-usb")]
 pub mod pcan_usb;
 
+#[cfg(feature = "cansub")]
+pub mod cansub;
+
 pub mod sw_isotp;
 
 
